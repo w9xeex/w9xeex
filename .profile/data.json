@@ -1,10 +1,14 @@
 {
- "key": "f8bba592",
- "stars": 3,
- "contributions": 40,
- "repos": 3,
+ "key": "5d856918",
+ "stars": 7,
+ "contributions": 47,
+ "repos": 4,
  "followers": 6,
  "languages": [
+  [
+   "Kotlin",
+   365723
+  ],
   [
    "Python",
    46930
@@ -102,17 +106,21 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 5
  },
  "pins": [
@@ -130,9 +138,27 @@
     "python",
     "telegram"
    ]
+  },
+  {
+   "name": "md-expressive",
+   "url": "https://github.com/w9xeex/md-expressive",
+   "text": "Unofficial Android client for the BARS.Web-Education school diary, built with Kotlin and Jetpack Compose. Grades, timetable, homework and Material You.",
+   "fork": false,
+   "stars": 4,
+   "language": "Kotlin",
+   "topics": []
   }
  ],
  "all": [
+  {
+   "name": "md-expressive",
+   "url": "https://github.com/w9xeex/md-expressive",
+   "text": "Unofficial Android client for the BARS.Web-Education school diary, built with Kotlin and Jetpack Compose. Grades, timetable, homework and Material You.",
+   "fork": false,
+   "stars": 4,
+   "language": "Kotlin",
+   "topics": []
+  },
   {
    "name": "ayugram-layout-fix",
    "url": "https://github.com/w9xeex/ayugram-layout-fix",
